@@ -1,5 +1,5 @@
--3d island shooter where you shoot waves at enemy players in an online multiplayer game.
--one hand holding a gun, one hand waving.. or 
-        - shoot with hands?
-        - *shoot* by extending your arm and hitting other players in the face for a facepalm shot instead of headshot
+- 3d island shooter where you shoot waves at enemy players in an online multiplayer game.
+- one hand holding a gun, one hand waving.. or 
+    - shoot with hands?
+    - *shoot* by extending your arm and hitting other players in the face for a facepalm shot instead of headshot
 - Safe points and waves 
