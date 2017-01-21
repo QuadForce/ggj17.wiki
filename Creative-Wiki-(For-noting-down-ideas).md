@@ -2,3 +2,4 @@
 -one hand holding a gun, one hand waving.. or 
         - shoot with hands?
         - *shoot* by extending your arm and hitting other players in the face for a facepalm shot instead of headshot
+- Safe points and waves 
